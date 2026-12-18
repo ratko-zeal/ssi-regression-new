@@ -1,0 +1,5 @@
+# The export step, the contract tests and make_golden.py (CI and local). Not the Streamlit app.
+# pandas/numpy match the versions tests/golden/_meta.json was generated with.
+pandas==3.1.2
+numpy==2.5.5
+pytest==9.2.0

@@ -1,0 +1,27 @@
+/* Theme (spec P9–P11): light, Streamlit's colours, Mulish everywhere (PC4). */
+:root {
+  --bg: #ffffff;
+  --bg-secondary: #f0f2f6;
+  --text: #262730;
+  --accent: #ff4b4b;
+  --font: 'Mulish', 'Source Sans Pro', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); }
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 21rem; flex: none; background: var(--bg-secondary); padding: 2rem 1.5rem; }
+.main { flex: 1; min-width: 0; padding: 2rem 3rem 6rem; }
+h1 { font-size: 2.75rem; font-weight: 700; margin: 0 0 1rem; }
+h2 { font-size: 1.75rem; font-weight: 600; }
+h3 { font-size: 1.75rem; font-weight: 600; margin: 1.5rem 0 0.75rem; }
+h5 { font-size: 1.1rem; font-weight: 600; margin: 1rem 0 0.5rem; }
+hr { border: none; border-top: 1px solid rgba(49, 51, 63, 0.2); margin: 2rem 0; }
+.logo { width: 100%; height: auto; }
+.caption { font-size: 0.875rem; color: rgba(49, 51, 63, 0.6); }
+.alert { padding: 1rem; border-radius: 0.5rem; }
+.alert-error { background: rgba(255, 43, 43, 0.09); color: #7d353b; }
+.link-button {
+  display: inline-block; padding: 0.4rem 0.75rem; border: 1px solid rgba(49, 51, 63, 0.2);
+  border-radius: 0.5rem; color: inherit; text-decoration: none; background: var(--bg);
+}
+.link-button:hover { border-color: var(--accent); color: var(--accent); }

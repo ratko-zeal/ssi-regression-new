@@ -1,0 +1,76 @@
+# CI for the static site, the assistant endpoint and the data contract (AGENTS.md §4).
+# The Streamlit app is deployed by Streamlit Community Cloud, not by this workflow.
+name: CI
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data:
+    name: Data contract (golden fixtures, export drift, contract tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # the export records the last commit that changed its inputs
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+      - name: Golden fixtures match the live logic
+        run: python scripts/make_golden.py --check
+      - name: Committed JSON matches a fresh export
+        run: python scripts/export_site_data.py --check
+      - name: Data contract tests
+        run: python -m pytest -q tests
+
+  site:
+    name: Site and endpoint (typecheck, lint, tests, build)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Lint
+        run: npm run lint
+      - name: Unit and golden-fixture tests
+        run: npm test
+      - name: Build
+        run: npx vite build
+      - name: Bundle size report
+        run: |
+          {
+            echo '### Bundle size (site/dist)'
+            echo '| file | bytes | gzip bytes |'
+            echo '|---|---:|---:|'
+            find site/dist -type f \( -name '*.js' -o -name '*.css' -o -name '*.json' -o -name '*.html' \) | sort | while read -r f; do
+              echo "| ${f#site/dist/} | $(wc -c < "$f") | $(gzip -9c "$f" | wc -c) |"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  off-limits:
+    name: Off-limits paths (AGENTS.md §2)
+    if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'off-limits-approved')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/check_offlimits.py origin/${{ github.base_ref }}

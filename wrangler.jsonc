@@ -1,0 +1,14 @@
+// Cloudflare Workers + static assets (spec §6). The static files in site/dist are served
+// without invoking the Worker; only /api/* runs it.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "seedstars-index",
+  "main": "api/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "site/dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true }
+}
