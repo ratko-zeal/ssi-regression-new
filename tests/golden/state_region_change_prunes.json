@@ -1,0 +1,3102 @@
+{
+ "state": {
+  "id": "region_change_prunes",
+  "description": "Kenya, Brazil, Nigeria picked under Global View, then Global View off and regions = [Africa]: Brazil is dropped, order kept.",
+  "global_view": false,
+  "regions_input": [
+   "Africa"
+  ],
+  "countries_input": [
+   "Kenya",
+   "Brazil",
+   "Nigeria"
+  ],
+  "show_maturity_areas": true
+ },
+ "score_column": "Final_Score_0_100",
+ "regions_list": [
+  "Africa",
+  "Asia",
+  "CEE",
+  "Europe",
+  "LATAM",
+  "MENA",
+  "North America",
+  "Oceania"
+ ],
+ "selected_regions": [
+  "Africa"
+ ],
+ "available_countries": [
+  "Angola",
+  "Benin",
+  "Botswana",
+  "Burkina Faso",
+  "Burundi",
+  "Cameroon",
+  "Central African Republic",
+  "Chad",
+  "Congo",
+  "Equatorial Guinea",
+  "Eritrea",
+  "Eswatini",
+  "Ethiopia",
+  "Gabon",
+  "Gambia",
+  "Ghana",
+  "Guinea",
+  "Guinea-Bissau",
+  "Ivory Coast",
+  "Kenya",
+  "Lesotho",
+  "Liberia",
+  "Madagascar",
+  "Malawi",
+  "Mali",
+  "Mauritania",
+  "Mauritius",
+  "Mozambique",
+  "Namibia",
+  "Niger",
+  "Nigeria",
+  "Rwanda",
+  "Senegal",
+  "Seychelles",
+  "Sierra Leone",
+  "Somalia",
+  "South Africa",
+  "South Sudan",
+  "Sudan",
+  "Tanzania",
+  "Togo",
+  "Uganda",
+  "Zambia",
+  "Zimbabwe"
+ ],
+ "selected_countries": [
+  "Kenya",
+  "Nigeria"
+ ],
+ "C1_leaderboard": {
+  "empty": false,
+  "y_title": "Final Score 0 100",
+  "bars": [
+   {
+    "country": "South Africa",
+    "score": 49.94461144689773,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Kenya",
+    "score": 38.139613467807656,
+    "maturity": "Advancing",
+    "highlight": "Selected",
+    "color": "#ff7433"
+   },
+   {
+    "country": "Nigeria",
+    "score": 33.77699263226175,
+    "maturity": "Advancing",
+    "highlight": "Selected",
+    "color": "#ff7433"
+   },
+   {
+    "country": "Ghana",
+    "score": 26.828431124040257,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Uganda",
+    "score": 24.724051367466,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Ethiopia",
+    "score": 23.311699447217105,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Zimbabwe",
+    "score": 21.73503014694135,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Seychelles",
+    "score": 20.062797060192548,
+    "maturity": "Advancing",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Eritrea",
+    "score": 19.306448152066867,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Eswatini",
+    "score": 18.873751527992404,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Rwanda",
+    "score": 18.766890111990765,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Sudan",
+    "score": 18.43936118461464,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Cameroon",
+    "score": 18.283004969000316,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Lesotho",
+    "score": 18.104322308648072,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Guinea-Bissau",
+    "score": 17.60744223703725,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Mauritius",
+    "score": 16.197736378818202,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Gabon",
+    "score": 16.04207617023661,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Liberia",
+    "score": 15.347597322483676,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Botswana",
+    "score": 15.068781442127186,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Equatorial Guinea",
+    "score": 14.858128041578064,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Ivory Coast",
+    "score": 13.391393472381267,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Guinea",
+    "score": 12.687711308811467,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Zambia",
+    "score": 12.61015480580098,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Tanzania",
+    "score": 11.846448143710852,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Gambia",
+    "score": 11.654160949642964,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Central African Republic",
+    "score": 11.244288677755993,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Togo",
+    "score": 11.083961319608482,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Chad",
+    "score": 10.944929502599267,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Niger",
+    "score": 10.918511742962217,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Congo",
+    "score": 10.729169493251453,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "South Sudan",
+    "score": 10.35402503704227,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Malawi",
+    "score": 10.075862450197382,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Namibia",
+    "score": 9.472434340814134,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Mozambique",
+    "score": 6.518589445050707,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Burkina Faso",
+    "score": 6.060645389923263,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Madagascar",
+    "score": 6.033579926860664,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Benin",
+    "score": 5.536747031192375,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Mali",
+    "score": 5.442136738672987,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Senegal",
+    "score": 5.432476842836238,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Sierra Leone",
+    "score": 5.097691008587211,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Burundi",
+    "score": 4.1373795361318315,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Somalia",
+    "score": 3.7159888826601986,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Angola",
+    "score": 3.3118396994755397,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   },
+   {
+    "country": "Mauritania",
+    "score": 2.869520562162141,
+    "maturity": "Nascent",
+    "highlight": "Other",
+    "color": "#054b81"
+   }
+  ],
+  "bands": [
+   {
+    "label": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.5,
+    "x0": -0.5,
+    "x1": 7.5,
+    "label_x": 3.5,
+    "label_y": 49.94461144689773
+   },
+   {
+    "label": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.5,
+    "x0": 7.5,
+    "x1": 43.5,
+    "label_x": 25.5,
+    "label_y": 49.94461144689773
+   }
+  ]
+ },
+ "C2_donut": {
+  "slices": [
+   {
+    "maturity": "Advancing",
+    "count": 8,
+    "color": "#59b0F2"
+   },
+   {
+    "maturity": "Nascent",
+    "count": 36,
+    "color": "#0865AC"
+   }
+  ]
+ },
+ "C3_bubble": {
+  "empty": false,
+  "hg_column": "# of High Growth Companies",
+  "trace_order": [
+   "Nascent",
+   "Advancing"
+  ],
+  "points": [
+   {
+    "country": "Angola",
+    "x": 3.4118396994755398,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Benin",
+    "x": 5.636747031192375,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Botswana",
+    "x": 15.168781442127186,
+    "y": 3.0,
+    "size": 1.7320508075688772,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Burundi",
+    "x": 4.237379536131831,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Cameroon",
+    "x": 18.383004969000318,
+    "y": 11.0,
+    "size": 3.3166247903554,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Congo",
+    "x": 10.829169493251452,
+    "y": 4.0,
+    "size": 2.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Ethiopia",
+    "x": 23.411699447217106,
+    "y": 21.0,
+    "size": 4.58257569495584,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   },
+   {
+    "country": "Ghana",
+    "x": 26.92843112404026,
+    "y": 53.0,
+    "size": 7.280109889280518,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   },
+   {
+    "country": "Ivory Coast",
+    "x": 13.491393472381267,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Kenya",
+    "x": 38.23961346780766,
+    "y": 154.0,
+    "size": 12.409673645990857,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "black",
+    "line_width": 2
+   },
+   {
+    "country": "Madagascar",
+    "x": 6.133579926860664,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Malawi",
+    "x": 10.175862450197382,
+    "y": 2.0,
+    "size": 1.4142135623730951,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Mali",
+    "x": 5.542136738672987,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Mauritius",
+    "x": 16.297736378818204,
+    "y": 12.0,
+    "size": 3.4641016151377544,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Mozambique",
+    "x": 6.618589445050707,
+    "y": 2.0,
+    "size": 1.4142135623730951,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Namibia",
+    "x": 9.572434340814134,
+    "y": 3.0,
+    "size": 1.7320508075688772,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Nigeria",
+    "x": 33.876992632261754,
+    "y": 285.0,
+    "size": 16.881943016134134,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "black",
+    "line_width": 2
+   },
+   {
+    "country": "Rwanda",
+    "x": 18.866890111990767,
+    "y": 12.0,
+    "size": 3.4641016151377544,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Senegal",
+    "x": 5.532476842836238,
+    "y": 19.0,
+    "size": 4.358898943540674,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Seychelles",
+    "x": 20.16279706019255,
+    "y": 35.0,
+    "size": 5.916079783099616,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   },
+   {
+    "country": "Somalia",
+    "x": 3.8159888826601986,
+    "y": 6.0,
+    "size": 2.449489742783178,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "South Africa",
+    "x": 50.04461144689773,
+    "y": 255.0,
+    "size": 15.968719422671311,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   },
+   {
+    "country": "Sudan",
+    "x": 18.53936118461464,
+    "y": 1.0,
+    "size": 1.0,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Tanzania",
+    "x": 11.946448143710851,
+    "y": 15.0,
+    "size": 3.872983346207417,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Togo",
+    "x": 11.183961319608482,
+    "y": 3.0,
+    "size": 1.7320508075688772,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Uganda",
+    "x": 24.824051367466,
+    "y": 33.0,
+    "size": 5.744562646538029,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   },
+   {
+    "country": "Zambia",
+    "x": 12.710154805800979,
+    "y": 10.0,
+    "size": 3.1622776601683795,
+    "maturity": "Nascent",
+    "fill": "#0865AC",
+    "opacity": 0.6,
+    "line_color": "#0865AC",
+    "line_width": 1
+   },
+   {
+    "country": "Zimbabwe",
+    "x": 21.835030146941353,
+    "y": 6.0,
+    "size": 2.449489742783178,
+    "maturity": "Advancing",
+    "fill": "#59b0F2",
+    "opacity": 0.6,
+    "line_color": "#59b0F2",
+    "line_width": 1
+   }
+  ],
+  "legend_title": "Selected Countries",
+  "legend_entries": [
+   "Kenya",
+   "Nigeria"
+  ],
+  "areas": [
+   {
+    "fill": "#0865AC",
+    "opacity": 0.2,
+    "x0": 3.4118396994755398,
+    "x1": 20
+   },
+   {
+    "fill": "#59b0F2",
+    "opacity": 0.2,
+    "x0": 20,
+    "x1": 55
+   },
+   {
+    "fill": "#ff7433",
+    "opacity": 0.2,
+    "x0": 55,
+    "x1": 50.04461144689773
+   }
+  ]
+ },
+ "C4_radar": {
+  "empty": false,
+  "n_ranked": 44,
+  "radial_range": [
+   0,
+   100
+  ],
+  "traces": [
+   {
+    "country": "Kenya",
+    "color": "#054b81",
+    "r": [
+     56.81818181818181,
+     79.54545454545455,
+     84.0909090909091,
+     93.18181818181819,
+     59.09090909090908,
+     50.0,
+     56.81818181818181
+    ],
+    "theta": [
+     "Culture",
+     "Finance",
+     "Human Capital",
+     "Markets",
+     "Policy",
+     "Supports",
+     "Culture"
+    ]
+   },
+   {
+    "country": "Nigeria",
+    "color": "#FF7433",
+    "r": [
+     36.36363636363637,
+     75.0,
+     56.81818181818181,
+     97.72727272727273,
+     36.36363636363637,
+     54.54545454545454,
+     36.36363636363637
+    ],
+    "theta": [
+     "Culture",
+     "Finance",
+     "Human Capital",
+     "Markets",
+     "Policy",
+     "Supports",
+     "Culture"
+    ]
+   }
+  ]
+ },
+ "C5_drilldown": {
+  "empty": false,
+  "tabs": [
+   {
+    "domain": "Culture",
+    "empty": false,
+    "indicator_options": [
+     "Startups to total number of companies ratio",
+     "Global Innovation Index",
+     "Number of cumulative unicorns",
+     "Perceived opportunities rate",
+     "Entrepreneurship as a good career choice rate",
+     "% of Startups Exiting via Acquisition or IPO",
+     "Ratio of Series A to seed",
+     "Ratio of Series C to Series A Startups",
+     "Fear of failure rate",
+     "Female/Male TEA Ratio",
+     "Number of exits above 50M",
+     "Number of exits above 1B",
+     "Number of Ecosystem Networking Events Organized",
+     "Number of Corporate Innovation Challenges or Hackathons Hosted",
+     "Number of Scaleups Featured in National or International Media",
+     "Number of Mentions or Features in National or International Media"
+    ],
+    "default_indicators": [
+     "Startups to total number of companies ratio",
+     "Global Innovation Index",
+     "Number of cumulative unicorns"
+    ],
+    "country_order_top_to_bottom": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "plotly_y_categoryarray": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "country_sums": {
+     "Kenya": 19.66379631,
+     "Nigeria": 12.813261886
+    },
+    "tied_sums": [],
+    "colors": {
+     "Kenya": "#054b81",
+     "Nigeria": "#FF7433"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Startups to total number of companies ratio",
+      "score": 0.81562877
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Startups to total number of companies ratio",
+      "score": 0.771377066
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Global Innovation Index",
+      "score": 18.84816754
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Global Innovation Index",
+      "score": 12.04188482
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Number of cumulative unicorns",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of cumulative unicorns",
+      "score": 0.0
+     }
+    ]
+   },
+   {
+    "domain": "Finance",
+    "empty": false,
+    "indicator_options": [
+     "Early-stage Funding Volume",
+     "Financial market development Index",
+     "Number of IPOs in the Last 5 Years",
+     "Availability of Alternative Finance",
+     "Percentage of Startups Securing Series A or Beyond",
+     "Ease of getting credit",
+     "Number of Investors/VCs",
+     "Number of VC investors older than 5 years",
+     "Total Public Funding Allocated to Innovation and Entrepreneurship",
+     "Percentage of Startups with Access to Seed or Early-Stage Funding",
+     "Total Capital Invested in Startups and Scaleups",
+     "Total Funding Raised by Startups and Scaleups",
+     "Public capital market activity",
+     "Total Funding Raised by Startups",
+     "Total Capital Invested in Startups",
+     "Number of Funding Rounds Closed",
+     "Percentage of Startups Receiving Investment",
+     "Availability of Growth-Stage Capital for Scaleups",
+     "Diversity of Startup Funding Sources",
+     "Early-Stage Funding Growth",
+     "Total Growth-Stage Capital Invested in Scaleups",
+     "Average Time to Close a Funding Round",
+     "Emerging Investor Base: New Investors with less than 5 years of activity"
+    ],
+    "default_indicators": [
+     "Early-stage Funding Volume",
+     "Financial market development Index",
+     "Number of IPOs in the Last 5 Years"
+    ],
+    "country_order_top_to_bottom": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "plotly_y_categoryarray": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "country_sums": {
+     "Nigeria": 0.375733343,
+     "Kenya": 0.22973548500000002
+    },
+    "tied_sums": [],
+    "colors": {
+     "Nigeria": "#FF7433",
+     "Kenya": "#054b81"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Early-stage Funding Volume",
+      "score": 0.178400783
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Early-stage Funding Volume",
+      "score": 0.273063938
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Financial market development Index",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Financial market development Index",
+      "score": null
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Number of IPOs in the Last 5 Years",
+      "score": 0.05133470200000001
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of IPOs in the Last 5 Years",
+      "score": 0.102669405
+     }
+    ]
+   },
+   {
+    "domain": "Human Capital",
+    "empty": false,
+    "indicator_options": [
+     "Top Universities per country",
+     "Number of STEM graduates",
+     "H-index",
+     "Salary of software engineers",
+     "Youth Labour Participation rate",
+     "Score of data science and tech skills",
+     "Unemployment Rate",
+     "English proficiency",
+     "Quality of Vocational Trainings",
+     "Employee Engagement",
+     "Financial Literacy",
+     "Number of contributions by top 1000 GitHub users",
+     "Diversity and Inclusion Index-wage inequality",
+     "Human Development Index",
+     "Percentage of enrollment in secondary education",
+     "Total Number of Startups and Scaleups",
+     "Number of Startups Created"
+    ],
+    "default_indicators": [
+     "Top Universities per country",
+     "Number of STEM graduates",
+     "H-index"
+    ],
+    "country_order_top_to_bottom": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "plotly_y_categoryarray": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "country_sums": {
+     "Nigeria": 22.76361819,
+     "Kenya": 18.19090455
+    },
+    "tied_sums": [],
+    "colors": {
+     "Nigeria": "#FF7433",
+     "Kenya": "#054b81"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Top Universities per country",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Top Universities per country",
+      "score": null
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Number of STEM graduates",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of STEM graduates",
+      "score": null
+     },
+     {
+      "country": "Kenya",
+      "indicator": "H-index",
+      "score": 18.19090455
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "H-index",
+      "score": 22.76361819
+     }
+    ]
+   },
+   {
+    "domain": "Markets",
+    "empty": false,
+    "indicator_options": [
+     "Number of Corporate Venture Capital (CVC) Funds investing in local Startups",
+     "Presence of international influencers (like Tim Cook)",
+     "Total Government Funding allocated to early-stage Startups and Scale-ups",
+     "Growth Rates in Tech",
+     "Growth Rates in Biotech",
+     "Growth Rates in Cleantech",
+     "Growth Rates in Fintech",
+     "R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta)",
+     "Branches of multinational companies (e.g. Google, Microsoft)",
+     "Ecosystem Networking Activity: Count of Meetup Groups/ Entrepreneurship Networking events",
+     "Number of Research Publications in High-Impact Journals"
+    ],
+    "default_indicators": [
+     "Number of Corporate Venture Capital (CVC) Funds investing in local Startups",
+     "Presence of international influencers (like Tim Cook)",
+     "Total Government Funding allocated to early-stage Startups and Scale-ups"
+    ],
+    "country_order_top_to_bottom": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "plotly_y_categoryarray": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "country_sums": {
+     "Nigeria": 1.209004347,
+     "Kenya": 0.379578668
+    },
+    "tied_sums": [],
+    "colors": {
+     "Nigeria": "#FF7433",
+     "Kenya": "#054b81"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Number of Corporate Venture Capital (CVC) Funds investing in local Startups",
+      "score": 0.379578668
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of Corporate Venture Capital (CVC) Funds investing in local Startups",
+      "score": 0.721199469
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Presence of international influencers (like Tim Cook)",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Presence of international influencers (like Tim Cook)",
+      "score": 0.487804878
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Total Government Funding allocated to early-stage Startups and Scale-ups",
+      "score": null
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Total Government Funding allocated to early-stage Startups and Scale-ups",
+      "score": null
+     }
+    ]
+   },
+   {
+    "domain": "Policy",
+    "empty": false,
+    "indicator_options": [
+     "Government R&D Expenditure % GDP",
+     "Corruption index / Rule of law",
+     "Corporate tax rate",
+     "Ease of starting a business index",
+     "Public Open Data Initiatives",
+     "E-Government Index",
+     "IP Protection Score",
+     "Political transformation index",
+     "FDI Confidence index emerging markets rankings",
+     "Strength of IP Laws Score",
+     "Tax wedge",
+     "Internet freedom",
+     "Government effectiveness",
+     "Migration management",
+     "Regulatory quality",
+     "Startup Survival Rate (2+ Years)",
+     "Cost starting a business (% of income per capita)"
+    ],
+    "default_indicators": [
+     "Government R&D Expenditure % GDP",
+     "Corruption index / Rule of law",
+     "Corporate tax rate"
+    ],
+    "country_order_top_to_bottom": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "plotly_y_categoryarray": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "country_sums": {
+     "Kenya": 64.617814755,
+     "Nigeria": 36.47666667
+    },
+    "tied_sums": [],
+    "colors": {
+     "Kenya": "#054b81",
+     "Nigeria": "#FF7433"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Government R&D Expenditure % GDP",
+      "score": 7.3811480849999995
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Government R&D Expenditure % GDP",
+      "score": null
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Corruption index / Rule of law",
+      "score": 40.57
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Corruption index / Rule of law",
+      "score": 19.81
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Corporate tax rate",
+      "score": 16.66666667
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Corporate tax rate",
+      "score": 16.66666667
+     }
+    ]
+   },
+   {
+    "domain": "Supports",
+    "empty": false,
+    "indicator_options": [
+     "Number of Accelerators",
+     "Number of incubators",
+     "Number of research institutes",
+     "Number of coworking spaces",
+     "Cost of Internet (60 Mbps or more, unlimited data cable/adsl) utlities monthly in USD",
+     "Cost of internet per month/USD",
+     "Internet speed",
+     "Number of global startup events",
+     "Availability of tech services (fintech services, crypto)",
+     "Industry association memberships",
+     "Number of Angel Investors Supporting Startups",
+     "Number of startup competitions",
+     "Number of Co-Working Spaces Supporting Startups",
+     "Number of Startups and Projects Supported by Service Providers",
+     "Availability of legal and accounting services for entrepreneurs.",
+     "Number of Startup or Innovation-Ready Service Providers",
+     "Percentage of Scaleup-Ready Service Providers",
+     "Number of Startup-Ready Service Providers"
+    ],
+    "default_indicators": [
+     "Number of Accelerators",
+     "Number of incubators",
+     "Number of research institutes"
+    ],
+    "country_order_top_to_bottom": [
+     "Nigeria",
+     "Kenya"
+    ],
+    "plotly_y_categoryarray": [
+     "Kenya",
+     "Nigeria"
+    ],
+    "country_sums": {
+     "Nigeria": 2.690908742,
+     "Kenya": 2.217295751
+    },
+    "tied_sums": [],
+    "colors": {
+     "Nigeria": "#FF7433",
+     "Kenya": "#054b81"
+    },
+    "rows": [
+     {
+      "country": "Kenya",
+      "indicator": "Number of Accelerators",
+      "score": 1.082543978
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of Accelerators",
+      "score": 1.556156969
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Number of incubators",
+      "score": 1.134751773
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of incubators",
+      "score": 1.134751773
+     },
+     {
+      "country": "Kenya",
+      "indicator": "Number of research institutes",
+      "score": 0.0
+     },
+     {
+      "country": "Nigeria",
+      "indicator": "Number of research institutes",
+      "score": null
+     }
+    ]
+   }
+  ]
+ },
+ "C6_map": {
+  "legend_title": "Status / Maturity",
+  "trace_order": [
+   "Other",
+   "Nascent",
+   "Advancing"
+  ],
+  "countries": [
+   {
+    "country": "Afghanistan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 4.754186797318823,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Albania",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.320079254840133,
+    "hover_score": "14",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Algeria",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 15.310609884377246,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Angola",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 3.3118396994755397,
+    "hover_score": "3",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Antigua and Barbuda",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 16.325829775417137,
+    "hover_score": "16",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Argentina",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 41.05592052231109,
+    "hover_score": "41",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Armenia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 16.907349852640255,
+    "hover_score": "17",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Aruba",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 22.79559734355469,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Australia",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 73.18132879970132,
+    "hover_score": "73",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Austria",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 52.9305817158884,
+    "hover_score": "53",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Azerbaijan",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 20.495630140452462,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bahamas",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 16.514270566835403,
+    "hover_score": "17",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bahrain",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.990468175494236,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bangladesh",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 23.922644329700724,
+    "hover_score": "24",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Barbados",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 13.178448080419292,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Belarus",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 27.68904127731166,
+    "hover_score": "28",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Belgium",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 52.72440726546128,
+    "hover_score": "53",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Benin",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 5.536747031192375,
+    "hover_score": "6",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bermuda",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.01479179070255,
+    "hover_score": "21",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bhutan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.989008164385762,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bolivia",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.0192205316978,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bosnia and Herzegovina",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 10.920442546975874,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Botswana",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 15.068781442127186,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Brazil",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 60.785120407127934,
+    "hover_score": "61",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Brunei",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 23.16154868301204,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Bulgaria",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 30.001915730530637,
+    "hover_score": "30",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Burkina Faso",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 6.060645389923263,
+    "hover_score": "6",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Burundi",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 4.1373795361318315,
+    "hover_score": "4",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Cambodia",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 7.449224789017885,
+    "hover_score": "7",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Cameroon",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 18.283004969000316,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Canada",
+    "region": "North America",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 72.50361204317255,
+    "hover_score": "73",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Cayman Islands",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 25.460371224771723,
+    "hover_score": "25",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Central African Republic",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 11.244288677755993,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Chad",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 10.944929502599267,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Chile",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 43.76973776727912,
+    "hover_score": "44",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "China",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 77.1147423202032,
+    "hover_score": "77",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Colombia",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 42.90402794501126,
+    "hover_score": "43",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Congo",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 10.729169493251453,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Costa Rica",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 22.396732789233045,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Croatia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 36.08443118858774,
+    "hover_score": "36",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Cuba",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 22.39505011505201,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Cyprus",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 35.13239603852868,
+    "hover_score": "35",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Czech Republic",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 47.35007273274133,
+    "hover_score": "47",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Denmark",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 69.75439676272896,
+    "hover_score": "70",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Djibouti",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 9.74507027301286,
+    "hover_score": "10",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Dominican Republic",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 13.458741194351564,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ecuador",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 23.106320574629123,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Egypt",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 38.90171676349332,
+    "hover_score": "39",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "El Salvador",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 12.557132722097633,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Equatorial Guinea",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 14.858128041578064,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Eritrea",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 19.306448152066867,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Estonia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 50.32255794267978,
+    "hover_score": "50",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Eswatini",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 18.873751527992404,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ethiopia",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 23.311699447217105,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Fiji",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 17.79111462584795,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Finland",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 56.66582955709478,
+    "hover_score": "57",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "France",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 73.15532059615762,
+    "hover_score": "73",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Gabon",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 16.04207617023661,
+    "hover_score": "16",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Gambia",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 11.654160949642964,
+    "hover_score": "12",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Georgia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 26.2385227113882,
+    "hover_score": "26",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Germany",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 83.36677282716562,
+    "hover_score": "83",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ghana",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 26.828431124040257,
+    "hover_score": "27",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Greece",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 43.784710117616186,
+    "hover_score": "44",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Guatemala",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 8.561050877865396,
+    "hover_score": "9",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Guinea",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 12.687711308811467,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Guinea-Bissau",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 17.60744223703725,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Haiti",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 1.7210240609254042,
+    "hover_score": "2",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Honduras",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.55384588396511,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Hungary",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 37.39406053164351,
+    "hover_score": "37",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Iceland",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 35.55041416702676,
+    "hover_score": "36",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "India",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 85.57435080929578,
+    "hover_score": "86",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Indonesia",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 50.62612815168072,
+    "hover_score": "51",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Iran",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 22.23176755243685,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Iraq",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 16.510409446851444,
+    "hover_score": "17",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ireland",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 47.99547724720766,
+    "hover_score": "48",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Isle of Man",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.403508445714262,
+    "hover_score": "21",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Israel",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 64.47603943675385,
+    "hover_score": "64",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Italy",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 56.31696092565265,
+    "hover_score": "56",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ivory Coast",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 13.391393472381267,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Jamaica",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.368974308312296,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Japan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 68.19693230504468,
+    "hover_score": "68",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Jordan",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 31.62866727998396,
+    "hover_score": "32",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Kazakhstan",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 25.19391164109374,
+    "hover_score": "25",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Kenya",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 38.139613467807656,
+    "hover_score": "38",
+    "border_color": "black",
+    "border_width": 2
+   },
+   {
+    "country": "Kosovo",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 12.237240818337275,
+    "hover_score": "12",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Kuwait",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 23.844416794209895,
+    "hover_score": "24",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Kyrgyzstan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 12.67666503128488,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Laos",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 4.7079334822522725,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Latvia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 37.22602154119228,
+    "hover_score": "37",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Lebanon",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 16.371576665284394,
+    "hover_score": "16",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Lesotho",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 18.104322308648072,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Liberia",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 15.347597322483676,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Libya",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 0.0,
+    "hover_score": "0",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Lithuania",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 38.65693538470206,
+    "hover_score": "39",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Luxembourg",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 39.48440923511144,
+    "hover_score": "39",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Madagascar",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 6.033579926860664,
+    "hover_score": "6",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Malawi",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 10.075862450197382,
+    "hover_score": "10",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Malaysia",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 49.50831713324424,
+    "hover_score": "50",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Maldives",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 11.63922452514127,
+    "hover_score": "12",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mali",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 5.442136738672987,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Malta",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 32.96916151440154,
+    "hover_score": "33",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mauritania",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 2.869520562162141,
+    "hover_score": "3",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mauritius",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 16.197736378818202,
+    "hover_score": "16",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mexico",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 48.61044106051027,
+    "hover_score": "49",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Micronesia",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 10.788534249131686,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Moldova",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 22.564809848062932,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mongolia",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.09160089855447,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Montenegro",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 20.2346098710455,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Morocco",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 25.72991473788832,
+    "hover_score": "26",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Mozambique",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 6.518589445050707,
+    "hover_score": "7",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Myanmar",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 12.18428023040288,
+    "hover_score": "12",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Namibia",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 9.472434340814134,
+    "hover_score": "9",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Nepal",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 15.868263604378674,
+    "hover_score": "16",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Netherlands",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 69.99477274670451,
+    "hover_score": "70",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "New Zealand",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 55.121423531074754,
+    "hover_score": "55",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Nicaragua",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.133751810502703,
+    "hover_score": "14",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Niger",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 10.918511742962217,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Nigeria",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 33.77699263226175,
+    "hover_score": "34",
+    "border_color": "black",
+    "border_width": 2
+   },
+   {
+    "country": "North Korea",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.63172564661412,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "North Macedonia",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.99619013810581,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Norway",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 59.42236294907384,
+    "hover_score": "59",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Oman",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.300248843506942,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Pakistan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 42.934181624196555,
+    "hover_score": "43",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Panama",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.955377836573454,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Papua New Guinea",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.87401620129643,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Paraguay",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 13.400537298125885,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Peru",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 35.009936452214994,
+    "hover_score": "35",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Philippines",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 49.123689919540645,
+    "hover_score": "49",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Poland",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 62.60506989571654,
+    "hover_score": "63",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Portugal",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 55.71638575727172,
+    "hover_score": "56",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Qatar",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 23.14972171258482,
+    "hover_score": "23",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Republic of the Congo",
+    "region": null,
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 19.98356222934838,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Romania",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 40.92539201112494,
+    "hover_score": "41",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Russia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 52.12914768330899,
+    "hover_score": "52",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Rwanda",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 18.766890111990765,
+    "hover_score": "19",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Samoa",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.043010480183629,
+    "hover_score": "14",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Saudi Arabia",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 49.42492837455935,
+    "hover_score": "49",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Senegal",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 5.432476842836238,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Serbia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 28.253907777219023,
+    "hover_score": "28",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Seychelles",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 20.062797060192548,
+    "hover_score": "20",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Sierra Leone",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 5.097691008587211,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Singapore",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 62.30675587475503,
+    "hover_score": "62",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Slovakia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 33.66262476336999,
+    "hover_score": "34",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Slovenia",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 36.58702142239164,
+    "hover_score": "37",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Solomon Islands",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 14.70459196509527,
+    "hover_score": "15",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Somalia",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 3.7159888826601986,
+    "hover_score": "4",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "South Africa",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 49.94461144689773,
+    "hover_score": "50",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "South Korea",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 65.16537608307337,
+    "hover_score": "65",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "South Sudan",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 10.35402503704227,
+    "hover_score": "10",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Spain",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 65.96597226489129,
+    "hover_score": "66",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Sri Lanka",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 21.630063662534223,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Sudan",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 18.43936118461464,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Suriname",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 17.601864957230354,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Sweden",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 63.360527563838666,
+    "hover_score": "63",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Switzerland",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 61.66323673049041,
+    "hover_score": "62",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Syria",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 6.211654352642329,
+    "hover_score": "6",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Taiwan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 44.61911619143632,
+    "hover_score": "45",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Tajikistan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 2.059144928363316,
+    "hover_score": "2",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Tanzania",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 11.846448143710852,
+    "hover_score": "12",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Thailand",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 44.159243605712355,
+    "hover_score": "44",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Timor-Leste",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 7.282140005040658,
+    "hover_score": "7",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Togo",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 11.083961319608482,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Tonga",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 17.664481627782006,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Trinidad and Tobago",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 18.110840599815457,
+    "hover_score": "18",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Tunisia",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 28.768298110833246,
+    "hover_score": "29",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Turkey",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 52.048966805323126,
+    "hover_score": "52",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Turkmenistan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 4.422684168092107,
+    "hover_score": "4",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Uganda",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 24.724051367466,
+    "hover_score": "25",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Ukraine",
+    "region": "CEE",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 36.18836966105714,
+    "hover_score": "36",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "United Arab Emirates",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 60.7074247484782,
+    "hover_score": "61",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "United Kingdom",
+    "region": "Europe",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 93.52153984404492,
+    "hover_score": "94",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "United States",
+    "region": "North America",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 100.0,
+    "hover_score": "100",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Uruguay",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 29.15064820244233,
+    "hover_score": "29",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Uzbekistan",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 24.69067175814044,
+    "hover_score": "25",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Vanuatu",
+    "region": "Oceania",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 10.74284952247205,
+    "hover_score": "11",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Venezuela",
+    "region": "LATAM",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 20.58616079446135,
+    "hover_score": "21",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Vietnam",
+    "region": "Asia",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 40.46338245355496,
+    "hover_score": "40",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Yemen",
+    "region": "MENA",
+    "category": "Other",
+    "fill": "#d4d4d8",
+    "score": 4.6478343324953455,
+    "hover_score": "5",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Zambia",
+    "region": "Africa",
+    "category": "Nascent",
+    "fill": "#0865AC",
+    "score": 12.61015480580098,
+    "hover_score": "13",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   },
+   {
+    "country": "Zimbabwe",
+    "region": "Africa",
+    "category": "Advancing",
+    "fill": "#59b0F2",
+    "score": 21.73503014694135,
+    "hover_score": "22",
+    "border_color": "rgba(0,0,0,0)",
+    "border_width": 0.5
+   }
+  ]
+ }
+}
