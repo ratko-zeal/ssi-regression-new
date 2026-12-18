@@ -9,3 +9,12 @@ __pycache__/
 
 # Operating system files
 .DS_Store
+
+# Site build (static site + assistant endpoint)
+node_modules/
+site/dist/
+.venv/
+.wrangler/
+.dev.vars
+.env
+*.tsbuildinfo
