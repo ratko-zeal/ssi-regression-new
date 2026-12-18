@@ -1,0 +1,24 @@
+{
+ "generator": "scripts/make_golden.py",
+ "baseline_commit": "be67446",
+ "inputs_sha256": {
+  "Input_scores.csv": "90bcf239a721527aa90035f970fda9d423fc52003de282310108d5f2c2ac9149",
+  "country_regions.csv": "c7c8515e90ce2176d5c3267f05a2dda2360b322e86c53bf7f775d4f7c6828433",
+  "domains.csv": "f63359515e2ef8ec3182a1deeeabef5756f6eadbd36fc2c1f45403ce2b30022e",
+  "final_scores.csv": "4c0811099f36e7c3fee30d4a15517ecced4112a94ba8681110868f19a5c29c2f",
+  "indicator_scores.csv": "ecbaebc82157ac81ea0062e4e1205fb493aeec790ed199e862cb560daa9cad9f"
+ },
+ "pandas": "3.1.2",
+ "numpy": "2.5.5",
+ "states": [
+  "global",
+  "region_africa",
+  "global_3_countries",
+  "region_africa_3_countries",
+  "region_change_prunes",
+  "global_6_countries",
+  "global_max_selection",
+  "no_regions"
+ ],
+ "note": "Floats are written at full precision; compare with abs tolerance 1e-9. null = NaN/missing."
+}

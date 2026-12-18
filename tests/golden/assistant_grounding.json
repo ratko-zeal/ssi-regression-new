@@ -1,0 +1,55 @@
+{
+ "source": "streamlit_app/AI/ai_helper.py:89-132 at be67446",
+ "cases": [
+  {
+   "prompt": "What's the data for Nigeria?",
+   "mentioned_countries": [
+    "Nigeria"
+   ],
+   "header": "\n\n[DATA DUMP]\nHere is the internal data for the mentioned countries. Use this as your primary source of truth:\n",
+   "country_blocks": {
+    "Nigeria": "\n--- NIGERIA ---\n- Overall Score: 33.8/100\n- Maturity Level: Advancing\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Markets: 0.8\n  - Culture: 9.6\n  - Supports: 23.9\n  - Finance: 24.4\n  - Policy: 26.6\n  - Human Capital: 27.7\n- Key Improvement Opportunities within 'Markets':\n  - R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta): 0.0\n  - Branches of multinational companies (e.g. Google, Microsoft): 0.0\n  - Ecosystem Networking Activity: Count of Meetup Groups/ Entrepreneurship Networking events: 0.0\n"
+   }
+  },
+  {
+   "prompt": "Compare Kenya and South Africa",
+   "mentioned_countries": [
+    "Kenya",
+    "South Africa"
+   ],
+   "header": "\n\n[DATA DUMP]\nHere is the internal data for the mentioned countries. Use this as your primary source of truth:\n",
+   "country_blocks": {
+    "Kenya": "\n--- KENYA ---\n- Overall Score: 38.1/100\n- Maturity Level: Advancing\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Markets: 0.5\n  - Culture: 16.7\n  - Supports: 19.8\n  - Finance: 25.2\n  - Policy: 31.4\n  - Human Capital: 34.4\n- Key Improvement Opportunities within 'Markets':\n  - R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta): 0.0\n  - Branches of multinational companies (e.g. Google, Microsoft): 0.0\n  - Ecosystem Networking Activity: Count of Meetup Groups/ Entrepreneurship Networking events: 0.0\n",
+    "South Africa": "\n--- SOUTH AFRICA ---\n- Overall Score: 49.9/100\n- Maturity Level: Advancing\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Finance: 17.5\n  - Supports: 18.2\n  - Markets: 25.5\n  - Culture: 34.5\n  - Human Capital: 38.9\n  - Policy: 42.9\n- Key Improvement Opportunities within 'Finance':\n  - Total Funding Raised by Startups and Scaleups: 0.0\n  - Total Growth-Stage Capital Invested in Scaleups: 0.0\n  - Diversity of Startup Funding Sources: 0.0\n"
+   }
+  },
+  {
+   "prompt": "How can Congo improve its score?",
+   "mentioned_countries": [
+    "Congo"
+   ],
+   "header": "\n\n[DATA DUMP]\nHere is the internal data for the mentioned countries. Use this as your primary source of truth:\n",
+   "country_blocks": {
+    "Congo": "\n--- CONGO ---\n- Overall Score: 10.7/100\n- Maturity Level: Nascent\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Markets: 0.0\n  - Supports: 4.1\n  - Human Capital: 18.5\n  - Policy: 19.6\n  - Culture: 20.8\n  - Finance: 31.1\n- Key Improvement Opportunities within 'Markets':\n  - R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta): 0.0\n  - Branches of multinational companies (e.g. Google, Microsoft): 0.0\n  - Ecosystem Networking Activity: Count of Meetup Groups/ Entrepreneurship Networking events: 0.0\n"
+   }
+  },
+  {
+   "prompt": "Tell me about Papua New Guinea",
+   "mentioned_countries": [
+    "Guinea",
+    "Papua New Guinea"
+   ],
+   "header": "\n\n[DATA DUMP]\nHere is the internal data for the mentioned countries. Use this as your primary source of truth:\n",
+   "country_blocks": {
+    "Guinea": "\n--- GUINEA ---\n- Overall Score: 12.7/100\n- Maturity Level: Nascent\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Markets: 0.0\n  - Supports: 0.0\n  - Culture: 2.9\n  - Finance: 14.7\n  - Human Capital: 26.7\n  - Policy: 28.1\n- Key Improvement Opportunities within 'Markets':\n  - Number of Corporate Venture Capital (CVC) Funds investing in local Startups: 0.0\n  - R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta): 0.0\n  - Branches of multinational companies (e.g. Google, Microsoft): 0.0\n",
+    "Papua New Guinea": "\n--- PAPUA NEW GUINEA ---\n- Overall Score: 19.9/100\n- Maturity Level: Nascent\n- Domain Scores (0-100, lower is a bigger opportunity for improvement):\n  - Markets: 0.0\n  - Finance: 18.6\n  - Culture: 22.2\n  - Policy: 24.7\n  - Human Capital: 26.9\n  - Supports: 63.6\n- Key Improvement Opportunities within 'Markets':\n  - Number of Corporate Venture Capital (CVC) Funds investing in local Startups: 0.0\n  - R&D centers of multinational companies (e.g. Alphabet, Microsoft, Meta): 0.0\n  - Branches of multinational companies (e.g. Google, Microsoft): 0.0\n"
+   }
+  },
+  {
+   "prompt": "What is the Seedstars Ecosystem Index?",
+   "mentioned_countries": [],
+   "header": "",
+   "country_blocks": {}
+  }
+ ]
+}
